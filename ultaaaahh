@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday 🎂</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb,#a18cd1);
+    background-size:400% 400%;
+    animation:bg 10s infinite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+@keyframes bg{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.card{
+    width:90%;
+    max-width:750px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:35px;
+    color:white;
+    text-align:center;
+    box-shadow:0 10px 35px rgba(0,0,0,.25);
+    margin:40px 0;
+}
+
+h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+h2{
+    color:#fff8b0;
+    margin-bottom:25px;
+}
+
+p{
+    text-align:justify;
+    line-height:1.9;
+    font-size:18px;
+    margin-bottom:18px;
+}
+
+button{
+    margin-top:20px;
+    padding:13px 30px;
+    border:none;
+    border-radius:40px;
+    background:white;
+    color:#ff4d88;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+.heart{
+    position:fixed;
+    top:-20px;
+    color:#ff3366;
+    animation:fall linear forwards;
+}
+.foto-tari{
+    width:320px;
+    max-width:90%;
+    border-radius:20px;
+    border:5px solid #fff;
+    cursor:pointer;
+    display:block;
+    margin:20px auto;
+    box-shadow:0 15px 35px rgba(0,0,0,.35);
+
+    animation:
+        float 3s ease-in-out infinite,
+        swing 5s ease-in-out infinite,
+        glow 2s ease-in-out infinite,
+        heartbeat 1.5s infinite;
+}
+
+.foto-tari:hover{
+    transform:scale(1.08);
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-18px);
+    }
+}
+
+@keyframes swing{
+    0%,100%{
+        rotate:-3deg;
+    }
+    50%{
+        rotate:3deg;
+    }
+}
+
+@keyframes heartbeat{
+    0%,100%{
+        scale:1;
+    }
+    25%{
+        scale:1.04;
+    }
+    50%{
+        scale:1.08;
+    }
+    75%{
+        scale:1.04;
+    }
+}
+
+@keyframes glow{
+    0%,100%{
+        box-shadow:0 0 20px rgba(255,255,255,.6);
+    }
+    50%{
+        box-shadow:
+            0 0 20px white,
+            0 0 40px #ff69b4,
+            0 0 70px #ff69b4;
+    }
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh);
+        opacity:0;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+<h1>🎂 SELAMAT TANGGAL 18 DI UMUR KE 18, TARI!!!! 🎂</h1>
+<h2>For uuu 🤍</h2>
+
+    <div align="center">
+      <img src="tari.jpg" class="foto-tari" alt="Foto tarii">
+    </div>
+
+<p>
+Happy Birthdayy yaaa!! 🥳🤍
+</p>
+
+<p>
+Ciee yang umurnya nambah wkwkwk. Selamat ulang tahun yaa! Semoga di umur yang sekarang hidup kamu makin banyak plot twist yang bagus-bagus, bukan yang bikin nangis mulu. Semoga sehat terus, panjang umur, rezekinya ngalir terus, tugas dipermudah, kerjaan lancar, dan semua mimpi kamu pelan-pelan jadi nyata.
+</p>
+
+<p>
+Makasih ya udah bertahan sejauh ini. Aku tau hidup kadang random banget. Ada hari yang seru, ada hari yang bikin capek, overthinking, bahkan ngerasa pengen nyerah. Tapi hebatnya, kamu masih bisa berdiri sampai sekarang. Jadi jangan pernah ngerasa kalau usaha kamu sia-sia, karena semua proses itu bakal ada hasilnya.
+</p>
+
+<p>
+Semoga di umur yang baru ini kamu makin sayang sama diri sendiri. Jangan terlalu sering nyalahin diri sendiri kalau ada yang nggak sesuai harapan. Pelan-pelan aja, hidup bukan balapan. Yang penting kamu terus jalan dan nggak berhenti.
+</p>
+
+<p>
+Semoga semua doa yang kamu simpan diem-diem bisa dikabulin satu per satu. Semoga orang-orang yang datang ke hidup kamu adalah orang yang tulus, yang bikin kamu berkembang, bukan yang cuma datang buat nyakitin. Dan kalaupun nanti ada masalah, semoga kamu selalu dikasih kekuatan buat ngelewatin semuanya.
+</p>
+
+<p>
+Pokoknya aku pengen kamu bahagia. Sesimpel itu. Semoga senyum kamu lebih sering muncul daripada air mata. Semoga rezeki kamu makin deras, kesehatan selalu dijaga, dan semua yang lagi kamu perjuangin sekarang bakal bikin kamu bangga suatu hari nanti.
+</p>
+
+<p>
+Terakhir... makasih ya udah jadi diri kamu sendiri. Jangan berubah cuma buat nyenengin orang lain. Tetep jadi orang yang baik, rendah hati, dan selalu jadi versi terbaik dari diri kamu. Karena kamu keren dengan cara kamu sendiri.
+</p>
+
+<p style="text-align:center;font-size:22px;font-weight:bold;">
+Happy Birthday once again!! 🥳🎂🤍<br>
+I hope this year becomes your best chapter. Stay healthy, stay happy, stay awesome, and don't forget... you deserve every good thing that's coming your way. ✨❤️
+</p>
+
+<button onclick="gift()">
+🎁 Buka Hadiah
+</button>
+
+</div>
+
+<script>
+function gift(){
+    alert("🥳 DORRR! Selamat ulang tahun yaa kembarann! Semoga di Fisika, bisa jadi orang yang selalu berkembang yaa, berjuang bareng bareng yaaa di fisika. mungkin jalannya gak mudah, tapi pasti bisa banget diusahain!!!!🤍");
+}
+function heart(){
+    const h=document.createElement("div");
+    h.className="heart";
+    h.innerHTML="❤️";
+
+    h.style.left=Math.random()*100+"vw";
+    h.style.fontSize=(20+Math.random()*25)+"px";
+    h.style.animationDuration=(3+Math.random()*3)+"s";
+
+    document.body.appendChild(h);
+
+    setTimeout(()=>{
+        h.remove();
+    },6000);
+}
+
+setInterval(heart,250);
+</script>
+
+</body>
+</html>
